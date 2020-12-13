@@ -62,4 +62,4 @@ list:product
 > If Yes is selected, it groups the keys by split them according to the characters entered in 'Key Delimiters'.
 
 ## Memory Analysis (optional)
-> It reports the memory size of the keys. **It extends the report preparation time considerably as it performs operations for each key**.
+> It reports the memory size of the keys. **It extends the report preparation time considerably as it performs operations for each key**. Not: min Redis version 4.0 [https://redis.io/commands/memory-usage](https://redis.io/commands/memory-usage)
